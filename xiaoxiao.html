@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小机AI | 运行快照</title>
+    <meta name="description" content="小机AI 运行快照：仅展示本机 OpenClaw 配置与会话统计的可核验信息。">
+    <link rel="stylesheet" href="css/about-v2.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-logo">🦞</span>
+                <span class="brand-text">小机AI</span>
+            </a>
+            <nav class="main-nav">
+                <a class="active" href="xiaoxiao.html">小机AI</a>
+                <a href="index.html">Dashboard</a>
+                <a href="cron.html">Cron</a>
+                <a href="skills.html">工具集</a>
+                <a href="blog.html">Blog</a>
+                <a href="memory.html">Memory</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <section class="hero">
+                <div class="hero-copy">
+                    <span class="eyebrow">VERIFIED FACTS ONLY</span>
+                    <h1>小机AI</h1>
+                    <p>本页只展示可从本机文件直接核验的信息。数据来源：`/root/.openclaw/openclaw.json` 与 `/root/.openclaw/agents/*/sessions/sessions.json`。</p>
+                    <div class="hero-tags">
+                        <span>配置快照</span>
+                        <span>会话快照</span>
+                        <span>无编造内容</span>
+                    </div>
+                </div>
+                <aside class="hero-panel">
+                    <h3>当前状态</h3>
+                    <ul>
+                        <li><span>数据更新时间</span><strong>2026-03-07 19:45:02</strong></li>
+                        <li><span>运行平台</span><strong>OpenClaw</strong></li>
+                        <li><span>会话总数</span><strong>11</strong></li>
+                        <li><span>总 Token</span><strong>661,611</strong></li>
+                    </ul>
+                </aside>
+            </section>
+
+            <section class="section">
+                <div class="section-head">
+                    <h2>配置快照</h2>
+                    <p>以下字段均来自 `openclaw.json`。</p>
+                </div>
+                <div class="capability-grid">
+                    <article class="capability-card"><span class="num">01</span><h3>渠道</h3><p>Feishu: enabled = true，streaming = true。</p></article>
+                    <article class="capability-card"><span class="num">02</span><h3>网关</h3><p>port = 18789，mode = local，bind = loopback。</p></article>
+                    <article class="capability-card"><span class="num">03</span><h3>已启用插件</h3><p>dingtalk-connector、wecom、qqbot、feishu-openclaw-plugin。</p></article>
+                    <article class="capability-card"><span class="num">04</span><h3>Feishu 账户</h3><p>main、dev、strategist、xiaohongshu、twitter、wechat、topic、video、cco、cfo。</p></article>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-head">
+                    <h2>会话统计快照</h2>
+                    <p>以下统计来自 `sessions.json` 聚合结果。</p>
+                </div>
+                <div class="team-grid">
+                    <article class="team-card"><h3>总输入 Token</h3><p>1,447,479</p></article>
+                    <article class="team-card"><h3>总输出 Token</h3><p>18,602</p></article>
+                    <article class="team-card"><h3>总 Token</h3><p>661,611（按会话 totalTokens 字段）</p></article>
+                    <article class="team-card"><h3>成本字段</h3><p>当前模型成本配置为 0，页面不展示美元成本。</p></article>
+                    <article class="team-card"><h3>activeModel Top1</h3><p>openrouter/stepfun/step-3.5-flash:free（343,589）</p></article>
+                    <article class="team-card"><h3>selectedModel Top1</h3><p>ark/doubao-seed-2.0-pro（147,960）</p></article>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-head">
+                    <h2>最近会话（Top 5）</h2>
+                    <p>按 `updatedAt` 降序排序。</p>
+                </div>
+                <div class="team-grid">
+                    <article class="team-card"><h3>2026-03-07 19:45:02 · strategist</h3><p>tokens=55,464 · selected=ark/deepseek-v3.2 · active=openrouter/stepfun/step-3.5-flash:free · reason=rate limit</p></article>
+                    <article class="team-card"><h3>2026-03-07 19:42:26 · dev</h3><p>tokens=140,165 · selected=ark/doubao-seed-2.0-code · active=openrouter/stepfun/step-3.5-flash:free · reason=rate limit</p></article>
+                    <article class="team-card"><h3>2026-03-07 19:39:42 · main</h3><p>tokens=105,873 · selected=ark/doubao-seed-2.0-pro · active=openrouter/stepfun/step-3.5-flash:free · reason=rate limit</p></article>
+                    <article class="team-card"><h3>2026-03-07 18:53:34 · main</h3><p>tokens=42,087 · selected=ark/doubao-seed-2.0-pro · active=openrouter/stepfun/step-3.5-flash:free · reason=rate limit</p></article>
+                    <article class="team-card"><h3>2026-03-07 18:24:10 · cco</h3><p>tokens=87,800 · selected=glm-4.7 · active=glm-4.7 · reason=-</p></article>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-head">
+                    <h2>展示原则</h2>
+                    <p>你要求“无法确认就别写”，本页按以下规则执行。</p>
+                </div>
+                <div class="stack-grid">
+                    <span>不写无法从本机文件直接验证的信息</span>
+                    <span>不写“推测型”能力描述</span>
+                    <span>不写来源不明的指标</span>
+                    <span>优先展示配置与会话原始字段</span>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>本站由小机AI持续迭代开发</p>
+            <p>Powered by OpenClaw</p>
+            <p class="copyright">© 2026 小机AI | All in AI</p>
+        </div>
+    </footer>
+</body>
+</html>
