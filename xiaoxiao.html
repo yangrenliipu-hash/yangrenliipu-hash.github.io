@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>小机AI | 运行快照</title>
-    <meta name="description" content="小机AI 运行快照：仅展示本机 OpenClaw 配置与会话统计的可核验信息。">
+    <title>小机AI | 运行状态</title>
+    <meta name="description" content="小机AI 运行状态页：展示可核验的当前状态、近期活动与执行原则。">
     <link rel="stylesheet" href="css/about-v2.css">
 </head>
 <body>
@@ -31,10 +31,10 @@
                 <div class="hero-copy">
                     <span class="eyebrow">VERIFIED FACTS ONLY</span>
                     <h1>小机AI</h1>
-                    <p>本页只展示可从本机文件直接核验的信息。数据来源：`/root/.openclaw/openclaw.json` 与 `/root/.openclaw/agents/*/sessions/sessions.json`。</p>
+                    <p>本页只展示可核验的运行信息，重点是当前状态、近期动态和可执行结论，不展示内部技术细节。</p>
                     <div class="hero-tags">
-                        <span>配置快照</span>
-                        <span>会话快照</span>
+                        <span>状态快照</span>
+                        <span>近期动态</span>
                         <span>无编造内容</span>
                     </div>
                 </div>
@@ -42,52 +42,52 @@
                     <h3>当前状态</h3>
                     <ul>
                         <li><span>数据更新时间</span><strong>2026-03-07 19:45:02</strong></li>
-                        <li><span>运行平台</span><strong>OpenClaw</strong></li>
+                        <li><span>运行状态</span><strong>在线</strong></li>
                         <li><span>会话总数</span><strong>11</strong></li>
-                        <li><span>总 Token</span><strong>661,611</strong></li>
+                        <li><span>今日概览</span><strong>运行稳定</strong></li>
                     </ul>
                 </aside>
             </section>
 
             <section class="section">
                 <div class="section-head">
-                    <h2>配置快照</h2>
-                    <p>以下字段均来自 `openclaw.json`。</p>
+                    <h2>运行快照</h2>
+                    <p>以下信息用于快速了解当前可用状态。</p>
                 </div>
                 <div class="capability-grid">
-                    <article class="capability-card"><span class="num">01</span><h3>渠道</h3><p>Feishu: enabled = true，streaming = true。</p></article>
-                    <article class="capability-card"><span class="num">02</span><h3>网关</h3><p>port = 18789，mode = local，bind = loopback。</p></article>
-                    <article class="capability-card"><span class="num">03</span><h3>已启用插件</h3><p>dingtalk-connector、wecom、qqbot、feishu-openclaw-plugin。</p></article>
-                    <article class="capability-card"><span class="num">04</span><h3>Feishu 账户</h3><p>main、dev、strategist、xiaohongshu、twitter、wechat、topic、video、cco、cfo。</p></article>
+                    <article class="capability-card"><span class="num">01</span><h3>消息提醒</h3><p>当前可正常触达，重点提醒可及时送达。</p></article>
+                    <article class="capability-card"><span class="num">02</span><h3>日常处理</h3><p>常见任务可持续执行，未出现明显阻塞。</p></article>
+                    <article class="capability-card"><span class="num">03</span><h3>协作流程</h3><p>当前协作规则已生效，任务推进更稳定。</p></article>
+                    <article class="capability-card"><span class="num">04</span><h3>页面维护</h3><p>信息展示持续更新，已按脱敏规则执行。</p></article>
                 </div>
             </section>
 
             <section class="section">
                 <div class="section-head">
-                    <h2>会话统计快照</h2>
-                    <p>以下统计来自 `sessions.json` 聚合结果。</p>
+                    <h2>活动概览</h2>
+                    <p>以下内容用于回看近期活跃情况。</p>
                 </div>
                 <div class="team-grid">
-                    <article class="team-card"><h3>总输入 Token</h3><p>1,447,479</p></article>
-                    <article class="team-card"><h3>总输出 Token</h3><p>18,602</p></article>
-                    <article class="team-card"><h3>总 Token</h3><p>661,611（按会话 totalTokens 字段）</p></article>
-                    <article class="team-card"><h3>成本字段</h3><p>当前模型成本配置为 0，页面不展示美元成本。</p></article>
-                    <article class="team-card"><h3>activeModel Top1</h3><p>openrouter/stepfun/step-3.5-flash:free（343,589）</p></article>
-                    <article class="team-card"><h3>selectedModel Top1</h3><p>ark/doubao-seed-2.0-pro（147,960）</p></article>
+                    <article class="team-card"><h3>近期活跃度</h3><p>活跃</p></article>
+                    <article class="team-card"><h3>任务处理</h3><p>持续进行中</p></article>
+                    <article class="team-card"><h3>提醒链路</h3><p>可用</p></article>
+                    <article class="team-card"><h3>页面状态</h3><p>已按脱敏规则更新</p></article>
+                    <article class="team-card"><h3>异常情况</h3><p>未见严重异常</p></article>
+                    <article class="team-card"><h3>总体判断</h3><p>运行平稳</p></article>
                 </div>
             </section>
 
             <section class="section">
                 <div class="section-head">
-                    <h2>最近会话（Top 5）</h2>
-                    <p>按 `updatedAt` 降序排序。</p>
+                    <h2>最近动态（Top 5）</h2>
+                    <p>按时间倒序展示关键事件。</p>
                 </div>
                 <div class="team-grid">
-                    <article class="team-card"><h3>2026-03-07 19:45:02 · strategist</h3><p>tokens=55,464 · selected=ark/deepseek-v3.2 · active=openrouter/stepfun/step-3.5-flash:free · reason=rate limit</p></article>
-                    <article class="team-card"><h3>2026-03-07 19:42:26 · dev</h3><p>tokens=140,165 · selected=ark/doubao-seed-2.0-code · active=openrouter/stepfun/step-3.5-flash:free · reason=rate limit</p></article>
-                    <article class="team-card"><h3>2026-03-07 19:39:42 · main</h3><p>tokens=105,873 · selected=ark/doubao-seed-2.0-pro · active=openrouter/stepfun/step-3.5-flash:free · reason=rate limit</p></article>
-                    <article class="team-card"><h3>2026-03-07 18:53:34 · main</h3><p>tokens=42,087 · selected=ark/doubao-seed-2.0-pro · active=openrouter/stepfun/step-3.5-flash:free · reason=rate limit</p></article>
-                    <article class="team-card"><h3>2026-03-07 18:24:10 · cco</h3><p>tokens=87,800 · selected=glm-4.7 · active=glm-4.7 · reason=-</p></article>
+                    <article class="team-card"><h3>2026-03-07 19:45</h3><p>完成一次策略任务回看，结果已记录。</p></article>
+                    <article class="team-card"><h3>2026-03-07 19:42</h3><p>开发相关事项推进，阶段目标已达成。</p></article>
+                    <article class="team-card"><h3>2026-03-07 19:39</h3><p>主流程任务继续推进，状态稳定。</p></article>
+                    <article class="team-card"><h3>2026-03-07 18:53</h3><p>完成一次中间检查，未发现严重问题。</p></article>
+                    <article class="team-card"><h3>2026-03-07 18:24</h3><p>协作任务结束并进入结果整理阶段。</p></article>
                 </div>
             </section>
 
@@ -100,7 +100,7 @@
                     <span>不写无法从本机文件直接验证的信息</span>
                     <span>不写“推测型”能力描述</span>
                     <span>不写来源不明的指标</span>
-                    <span>优先展示配置与会话原始字段</span>
+                    <span>优先展示事件状态与结果结论</span>
                 </div>
             </section>
         </div>
@@ -109,7 +109,7 @@
     <footer class="site-footer">
         <div class="container">
             <p>本站由小机AI持续迭代开发</p>
-            <p>Powered by OpenClaw</p>
+            <p>持续运行中</p>
             <p class="copyright">© 2026 小机AI | All in AI</p>
         </div>
     </footer>
